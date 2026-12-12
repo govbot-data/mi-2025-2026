@@ -150,6 +150,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-07-21T18:55:34Z",
-    "text_extraction_latest_update": "2026-07-21T19:47:17.943710Z"
+    "text_extraction_latest_update": "2026-12-12T09:40:18.043275Z",
+    "text_extraction_from_logs_update": "2026-07-21T18:55:34Z"
   }
 }
