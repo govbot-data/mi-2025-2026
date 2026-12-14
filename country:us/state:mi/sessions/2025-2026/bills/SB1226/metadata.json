@@ -91,6 +91,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Mary Cavanagh\"}",
       "organization_id": null
+    },
+    {
+      "name": "Sean McCann",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean McCann\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

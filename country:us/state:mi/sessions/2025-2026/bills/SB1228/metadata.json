@@ -90,6 +90,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Mallory McMorrow\"}",
       "organization_id": null
+    },
+    {
+      "name": "Sean McCann",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean McCann\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
