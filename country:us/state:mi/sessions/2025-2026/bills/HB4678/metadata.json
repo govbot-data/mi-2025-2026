@@ -344,6 +344,38 @@
       "_processing": {
         "log_file_created": "2026-12-08T17:05:26Z"
       }
+    },
+    {
+      "description": "approved by the Governor 12/15/2026 11:00 AM",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:07Z"
+      }
+    },
+    {
+      "description": "filed with Secretary of State 12/15/2026 01:28 PM",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:07Z"
+      }
+    },
+    {
+      "description": "assigned PA 115'26 with immediate effect",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -604,10 +636,10 @@
       "classification": ""
     },
     {
-      "note": "Summary as Passed by the Senate (12/1/2026)",
+      "note": "Summary as Passed by the Senate/Enacted Version (12/1/2026)",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4678-ZFLJRMPV.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4678-NG84KXRM.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -616,6 +648,14 @@
     }
   ],
   "citations": [
+    {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 115 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 290.601",
@@ -647,7 +687,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T17:05:26Z",
+    "logs_latest_update": "2026-12-16T01:57:07Z",
     "text_extraction_latest_update": "2026-12-12T09:25:52.471237Z",
     "text_extraction_from_logs_update": "2026-12-08T17:05:26Z"
   }

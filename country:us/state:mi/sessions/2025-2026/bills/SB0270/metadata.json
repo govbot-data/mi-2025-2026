@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 0270",
-  "title": "Civil procedure: civil actions; immunity from civil action for individual who uses force in compliance with self-defense act; provide for. Amends secs. 2922b & 2922c of 1961 PA 236 (MCL 600.2922b & 600.2922c).",
+  "title": "Civil procedure: civil actions; immunity from civil action for individual who uses force in compliance with self-defense act; provide for. Amends secs. 2922b & 2922c of 1961 PA 236 (MCL 600.2922b & 600.2922c).   TIE BAR WITH: SB 1268'26",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -75,6 +75,14 @@
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 600.2922b",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 600.2922c",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,

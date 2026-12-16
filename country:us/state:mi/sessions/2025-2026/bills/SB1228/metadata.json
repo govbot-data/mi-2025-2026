@@ -40,6 +40,16 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:28:49Z"
       }
+    },
+    {
+      "description": "SENATE CO-SPONSOR(S) NAMED: SEAN MCCANN",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -134,7 +144,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:28:49Z",
+    "logs_latest_update": "2026-12-16T01:57:07Z",
     "text_extraction_latest_update": "2026-12-12T09:39:05.076154Z",
     "text_extraction_from_logs_update": "2026-11-27T21:28:49Z"
   }

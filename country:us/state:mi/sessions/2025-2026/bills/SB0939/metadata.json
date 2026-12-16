@@ -261,6 +261,36 @@
       "_processing": {
         "log_file_created": "2026-12-04T06:23:28Z"
       }
+    },
+    {
+      "description": "PASSED BY HOUSE WITHOUT AMENDMENT",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:06Z"
+      }
+    },
+    {
+      "description": "FULL TITLE AGREED TO",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:06Z"
+      }
+    },
+    {
+      "description": "ORDERED ENROLLED",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -495,6 +525,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Summary as Passed by the House (12/14/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2026-HLA-0934-54JC7K9Q.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [
@@ -521,7 +562,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:23:28Z",
+    "logs_latest_update": "2026-12-16T01:57:06Z",
     "text_extraction_latest_update": "2026-12-12T09:21:58.001132Z",
     "text_extraction_from_logs_update": "2026-12-04T06:23:28Z"
   }

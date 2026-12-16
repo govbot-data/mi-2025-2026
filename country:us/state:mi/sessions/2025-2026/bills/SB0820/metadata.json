@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 0820",
-  "title": "Elections: precinct boundaries; consolidated precincts; allow during certain local elections. Amends sec. 659 of 1954 PA 116 (MCL 168.569).",
+  "title": "Elections: precinct boundaries; consolidated precincts; allow during certain local elections. Amends sec. 659 of 1954 PA 116 (MCL 168.659).",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -329,7 +329,7 @@
   "citations": [
     {
       "publication": "Michigan Compiled Laws",
-      "citation": "MCL 168.569",
+      "citation": "MCL 168.659",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
