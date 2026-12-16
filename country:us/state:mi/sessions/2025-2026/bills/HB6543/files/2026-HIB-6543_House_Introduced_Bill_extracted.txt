@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6543 A bill to amend 1956 PA 218, entitled "The insurance code of 1956," (MCL 500.100 to 500.8302) by adding section 3406ll. the people of the state of michigan enact: Sec. 3406ll. (1) An insurer that delivers, issues for delivery, or renews in this state a health insurance policy shall provide coverage for pain management before, during, and after an in-office uterine or cervical procedure, such as the insertion, removal, and ongoing care related to the intrauterine device and the pain management before, during, and after the procedure. If an insured's attending provider recommends a particular pain management method or service in the medical setting considered appropriate by the attending provider and the patient based on a determination of medical necessity for the insured, the insurer must defer to the attending provider's determination that the particular pain management method or service in the medical setting is medically necessary for the insured. (2) Coverage required under this bill must not be subject to any deductible, coinsurance, copayment, or any other cost-sharing requirement. (3) The prior authorization provisions of 2212e do not apply to this section. An insurer described in subsection (1) shall not require prior authorization for pain management options before, during, and after in-office uterine and cervical procedures, including but not limited to treatments consistent with evidence-based clinical guidelines issued by the American College of Obstetricians and Gynecologists, or a successor organization. This requirement applies regardless of provider specialty or clinical setting to ensure timely access to appropriate pain management.

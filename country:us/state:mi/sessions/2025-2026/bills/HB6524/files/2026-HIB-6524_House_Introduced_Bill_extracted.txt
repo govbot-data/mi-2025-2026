@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6524 A bill to amend 1927 PA 175, entitled "The code of criminal procedure," (MCL 760.1 to 777.69) by adding section 2 to chapter XVI. the people of the state of michigan enact: CHAPTER XVI Sec. 2. (1) A victim of abuse, criminal sexual conduct, assault with intent to commit criminal sexual conduct, stalking, or a similar crime may elect to have a pseudonym or initials represent the victim's name in the complaint, indictment, court file, and ordinary court documents in any criminal court matter under this act. (2) The victim may make the selection under subsection (1) by submitting a written request to the court on a form developed by the state court administrative office. (3) As used in this section, "abuse" means conduct described in section 81, 81a, 136b, or 145e, or chapter LXVIIA of the Michigan penal code, 1931 PA 328, MCL 750.81, 750.81a, 750.136b, 750.145e, and 750.462a to 750.462h, or other abusive conduct.

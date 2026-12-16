@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6523 A bill to amend 1978 PA 389, entitled "An act to provide for the prevention and treatment of domestic and sexual violence; to develop and establish policies, procedures, and standards for providing domestic and sexual violence assistance programs and services; to declare the powers and duties of the Michigan domestic and sexual violence prevention and treatment board; to establish a domestic violence prevention and treatment fund and provide for its use; to provide for the powers and duties of certain state governmental officers and entities; to prescribe immunities and liabilities of certain persons and officials; and to prescribe penalties for violations of this act," (MCL 400.1501 to 400.1511) by adding section 4a. the people of the state of michigan enact: Sec. 4a. (1) Not later than 60 days after the effective date of the amendatory act that added this section, the board shall create and publish a poster, in portable document format (PDF) for use by institutions of higher education, public high schools, and public middle schools. The poster must contain all of the following: (a) Promotional information for the VOICES4 hotline operated by the department, including the telephone number for the VOICES4 hotline. (b) A statement that the VOICES4 hotline is available for use 24 hours a day, 365 days a year. (c) A statement that the VOICES4 hotline is confidential, free, and anonymous. (2) As used in this section, "institution of higher education" means a college or university described in section 4, 5, or 6 of article VIII of the state constitution of 1963 or a junior college or community college established under section 7 of article VIII of the state constitution of 1963.

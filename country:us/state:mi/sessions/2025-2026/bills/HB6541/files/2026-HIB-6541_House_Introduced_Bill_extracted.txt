@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6541 A bill to amend 1931 PA 328, entitled "The Michigan penal code," (MCL 750.1 to 750.568) by adding section 494a. the people of the state of michigan enact: Sec. 494a. (1) An individual who knowingly requests, uses, obtains, or attempts to obtain captured license plate data possessed by a law enforcement agency under false pretenses or for any purpose other than for a law enforcement purpose is guilty of a crime as follows: (a) For a first offense, a misdemeanor punishable by imprisonment for not more than 93 days, a fine of not more than $500.00, or both. (b) For a second or subsequent offense, a felony punishable by imprisonment for not more than 4 years, a fine of not more than $2,000.00, or both. (2) This section does not preclude a law enforcement agency from contracting with a person to hold and maintain captured license plate data for the law enforcement agency, provided that the person is subject to the policies of the law enforcement agency and subsection (1). Enacting section 1. This amendatory act takes effect 90 days after the date it is enacted into law.

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6554 A bill to amend 1972 PA 230, entitled "Stille-DeRossett-Hale single state construction code act," (MCL 125.1501 to 125.1531) by adding section 13l. the people of the state of michigan enact: Sec. 13l. (1) A single-family dwelling built on or after January 1, 2027 that has a parking space dedicated for that dwelling must have a minimum of 6 kilowatts of power capacity available to that parking space for electric vehicle charging. (2) A multifamily dwelling built on or after January 1, 2027 must have a minimum of 19 kilowatts of power capacity available for each 5 parking spaces that are dedicated for that dwelling for electric vehicle charging. (3) The bureau of construction codes may increase or add requirements beyond these minimum standards.

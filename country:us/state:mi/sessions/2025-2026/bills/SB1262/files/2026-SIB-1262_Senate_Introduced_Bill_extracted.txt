@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - Senate Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SENATE BILL NO. 1262 A bill to amend 1947 PA 336, entitled "An act to prohibit strikes by certain public employees; to provide review from disciplinary action with respect thereto; to provide for the mediation of grievances and the holding of elections; to declare and protect the rights and privileges of public employees; to require certain provisions in collective bargaining agreements; to prescribe means of enforcement and penalties for the violation of the provisions of this act; and to make appropriations," (MCL 423.201 to 423.217) by adding section 10a. the people of the state of michigan enact: Sec. 10a. (1) Except as otherwise provided under subsection (2), each electronic pay statement that a public school employer provides to a public employee must include a notice with the following statement: "Under the United States Supreme Court decision Janus v AFSCME, it is a violation of a public employee's First Amendment free speech rights for a public-sector bargaining representative to require the public employee to pay dues or fees to the bargaining representative unless the public employee consents." (2) If a public school employer does not provide electronic pay statements to its public employees, the public school employer shall send a biweekly email to each of its public employees that includes the statement described in subsection (1) on the corresponding Thursday of the week that the public school employer pays wages to its public employees.
