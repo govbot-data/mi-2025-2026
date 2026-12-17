@@ -1,0 +1,10 @@
+Title: SENATE CONCURRENT RESOLUTION NO. 17
+Official Title: 
+Source: versions - As Adopted by the Senate
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SENATE CONCURRENT RESOLUTION NO. 17 SENATE CONCURRENT RESOLUTION NO. 17 Senator Singh offered the following concurrent resolution: A concurrent resolution to provide for the final adjournment of the legislature. Resolved by the Senate (the House of Representatives concurring), That when the Senate adjourns on December 17, 2026, it stands adjourned until December 22, 2026, at 11:30am; and be it further Resolved, That when the House of Representatives adjourns on December 17, 2026, it stands adjourned until December 22, 2026, at 11:30am; and be it further Resolved, That when the Legislature adjourns on December 22, 2026, it stands adjourned without day.

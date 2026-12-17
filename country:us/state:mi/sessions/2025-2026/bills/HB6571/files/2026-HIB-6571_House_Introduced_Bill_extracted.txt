@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6571 A bill to amend 1976 PA 451, entitled "The revised school code," (MCL 380.1 to 380.1852) by adding section 1278f. the people of the state of michigan enact: Sec. 1278f. By not later than March 1, 2027, the department shall convene a workgroup to develop a rubric or system to ensure that students demonstrate attainment of the career success capacities described in section 1278e and to advise the department on implementing the rubric or system. The workgroup must include all of the following individuals: (a) Three teachers. (b) Three school administrators. (c) Three intermediate school district superintendents. (d) Three school district superintendents. (e) Three individuals who are professors at an institution of higher education. (f) Two individuals appointed at the department's discretion. (g) One individual who is retired from a position as an employee of the department, holds a doctorate degree in education leadership, and is a former member of the Michigan senate or house of representatives. Enacting section 1. This amendatory act does not take effect unless Senate Bill No. ____ (request no. S07839'26) or House Bill No. 6570 (request no. H07839'26) of the 103rd Legislature is enacted into law.

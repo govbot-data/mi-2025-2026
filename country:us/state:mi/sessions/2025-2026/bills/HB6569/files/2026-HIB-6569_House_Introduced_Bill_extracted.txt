@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6569 A bill to amend 1931 PA 328, entitled "The Michigan penal code," (MCL 750.1 to 750.568) by adding section 422b. the people of the state of michigan enact: Sec. 422b. An individual who makes a false accusation regarding another individual's interaction with a child, if the accusation meets all of the following conditions, is guilty of a felony punishable by imprisonment for not more than 15 years: (a) The accusation was a false assertion of fact. (b) The accusation was made during a proceeding in family court regarding child custody. (c) The accusation was made with malicious intent. Enacting section 1. This amendatory act takes effect 90 days after the date it is enacted into law.
