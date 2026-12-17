@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6519",
-  "title": "Crimes: other; penalties for violating age requirements for public accommodations; provide for.",
+  "title": "Crimes: other; penalties for violating age requirements for public accommodations; provide for. Amends sec. 411g of 1931 PA 328 (MCL 750.411g).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -102,7 +102,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 750.411g",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6519",

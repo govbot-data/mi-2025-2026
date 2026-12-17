@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6542",
-  "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for misuse of license plate reader data; provide for.  TIE BAR WITH: HB 6541'26",
+  "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for misuse of license plate reader data; provide for. Amends sec. 16x, ch. XVII of 1927 PA 175 (MCL 777.16x).   TIE BAR WITH: HB 6541'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -173,7 +173,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 777.16x",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6542",

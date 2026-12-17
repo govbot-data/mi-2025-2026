@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 5120",
-  "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends secs. 2559 & 2950 of 1961 PA 236 (MCL 600.2559 & 600.2950).   TIE BAR WITH: HB 6033'26,  HB 5121'25",
+  "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends secs. 2559 & 2950 of 1961 PA 236 (MCL 600.2559 & 600.2950).   TIE BAR WITH: HB 5121'25,  HB 6033'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -919,6 +919,21 @@
         },
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billconcurred/House/htm/2025-HCB-5120.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Enrolled Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2025-HNB-5120.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2025-HNB-5120.htm",
           "media_type": "text/html"
         }
       ],

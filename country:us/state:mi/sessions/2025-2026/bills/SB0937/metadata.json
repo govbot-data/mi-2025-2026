@@ -341,6 +341,18 @@
       "_processing": {
         "log_file_created": "2026-12-16T01:57:07Z"
       }
+    },
+    {
+      "description": "PRESENTED TO GOVERNOR 12/16/2026 1:02 PM",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
     }
   ],
   "sponsorships": [
@@ -582,6 +594,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Enrolled Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/pdf/2026-SNB-0937.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/htm/2026-SNB-0937.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -707,7 +734,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T01:57:07Z",
+    "logs_latest_update": "2026-12-17T12:31:20Z",
     "text_extraction_latest_update": "2026-12-16T02:01:01.053782Z",
     "text_extraction_from_logs_update": "2026-12-16T01:57:07Z"
   }

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6558",
-  "title": "Transportation: other; electric vehicle charging port; allow the construction and maintenance of charging ports at rest areas or travel information centers.",
+  "title": "Transportation: other; electric vehicle charging port; allow the construction and maintenance of charging ports at rest areas or travel information centers. Amends sec. 2 of 1941 PA 205 (MCL 252.52).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -95,7 +95,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 252.52",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6558",

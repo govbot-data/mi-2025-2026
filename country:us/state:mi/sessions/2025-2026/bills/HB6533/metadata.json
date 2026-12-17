@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6533",
-  "title": "Corrections: prisoners; certain uses of segregation by department; establish regulations.  TIE BAR WITH: HB 6532'26",
+  "title": "Corrections: prisoners; certain uses of segregation by department; establish regulations. Amends secs. 51 & 52 of 1953 PA 232 (MCL 791.251 & 791.252) & adds secs. 64a, 64b, 64c & 64d.  TIE BAR WITH: HB 6532'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -111,7 +111,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 791.251",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 791.252",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6533",

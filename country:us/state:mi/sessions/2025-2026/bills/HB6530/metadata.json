@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6530",
-  "title": "State: other; statewide fellowship program; establish.",
+  "title": "State: other; statewide fellowship program; establish. Amends title & secs. 1, 4 & 7 of 1994 PA 219 (MCL 408.221 et seq.) & adds secs. 7a, 7b, 7c, 7d, 7e & 7f.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -110,7 +110,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 408.221",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6530",

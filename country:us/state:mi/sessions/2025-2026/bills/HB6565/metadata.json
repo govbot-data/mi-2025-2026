@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6565",
-  "title": "State: symbol; Michigan state flag; redesign, and create flag commission to conduct redesign contest.",
+  "title": "State: symbol; Michigan state flag; redesign, and create flag commission to conduct redesign contest. Amends title & sec. 3 of 1911 PA 209 (MCL 2.23) & adds sec. 3a.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -94,7 +94,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 2.23",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6565",

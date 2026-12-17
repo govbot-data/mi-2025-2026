@@ -64,6 +64,26 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:35Z"
       }
+    },
+    {
+      "description": "RULES SUSPENDED",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:23Z"
+      }
+    },
+    {
+      "description": "PLACED ON IMMEDIATE PASSAGE",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:23Z"
+      }
     }
   ],
   "sponsorships": [
@@ -311,7 +331,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:35Z",
+    "logs_latest_update": "2026-12-17T12:31:23Z",
     "text_extraction_latest_update": "2026-12-12T09:40:13.509220Z",
     "text_extraction_from_logs_update": "2026-07-21T18:55:35Z"
   }

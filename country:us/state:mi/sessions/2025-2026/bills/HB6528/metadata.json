@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6528",
-  "title": "Economic development: downtown development authorities; capture of a library millage; prohibit.",
+  "title": "Economic development: downtown development authorities; capture of a library millage; prohibit. Amends secs. 203, 303, 404, 618, 715 & 814 of 2018 PA 57 (MCL 125.4203 et seq.).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -102,7 +102,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 125.4203",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6528",

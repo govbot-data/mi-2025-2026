@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6525",
-  "title": "Higher education: community colleges; report regarding compliance with Title IX and civil rights; require colleges and universities to provide.  TIE BAR WITH: HB 6523'26",
+  "title": "Higher education: community colleges; report regarding compliance with Title IX and civil rights; require colleges and universities to provide. Amends 1979 PA 94 (MCL 388.1601 - 388.1896) by adding secs. 217d & 241i.   TIE BAR WITH: HB 6523'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -135,7 +135,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 388.1601",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 388.1896",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6525",

@@ -1,12 +1,13 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 0938",
-  "title": "Individual income tax: credit; credit for the sale of mobile home park or seasonal mobile home to residents or resident's association or cooperative; provide for. Amends 1967 PA 281 (MCL 206.1 - 206.847) by adding secs. 281 & 678.   TIE BAR WITH: SB 0937'26",
+  "title": "Individual income tax: credit; credit for the sale of mobile home park or seasonal mobile home to residents or resident's association or cooperative; provide for. Amends 1967 PA 281 (MCL 206.1 - 206.847) by adding secs. 282 & 672.   TIE BAR WITH: SB 0937'26",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Corporate income tax: credits",
     "Housing: manufactured, modular, or mobile homes",
     "Individual income tax: credit",
     "Mobile homes: other"
@@ -342,6 +343,18 @@
       "_processing": {
         "log_file_created": "2026-12-16T01:57:06Z"
       }
+    },
+    {
+      "description": "PRESENTED TO GOVERNOR 12/16/2026 1:04 PM",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:22Z"
+      }
     }
   ],
   "sponsorships": [
@@ -528,6 +541,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Enrolled Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/pdf/2026-SNB-0938.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/htm/2026-SNB-0938.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -661,7 +689,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T01:57:06Z",
+    "logs_latest_update": "2026-12-17T12:31:22Z",
     "text_extraction_latest_update": "2026-12-16T02:01:53.699149Z",
     "text_extraction_from_logs_update": "2026-12-16T01:57:06Z"
   }

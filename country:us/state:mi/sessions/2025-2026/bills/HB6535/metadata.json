@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6535",
-  "title": "Criminal procedure: sentencing guidelines; sentencing guideline for assault and battery on certain vehicle operators and employees; provide for.  TIE BAR WITH: HB 6534'26",
+  "title": "Criminal procedure: sentencing guidelines; sentencing guideline for assault and battery on certain vehicle operators and employees; provide for. Amends sec. 16d, ch. XVII of 1927 PA 175 (MCL 777.16d).   TIE BAR WITH: HB 6534'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -120,7 +120,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 777.16d",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6535",

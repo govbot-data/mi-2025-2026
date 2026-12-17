@@ -102,14 +102,14 @@
     },
     {
       "description": "received on 12/09/2026",
-      "date": "2026-12-09",
+      "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "introduction"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-10T21:18:08Z"
+        "log_file_created": "2026-12-17T12:31:20Z"
       }
     },
     {
@@ -134,6 +134,122 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T01:57:07Z"
+      }
+    },
+    {
+      "description": "rule suspended",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "motion to discharge committee approved",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "placed on second reading",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "read a second time",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "placed on third reading",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "placed on immediate passage",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "read a third time",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "passed; given immediate effect Roll Call #444 Yeas 96 Nays 1 Excused 0 Not Voting 13",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "returned to Senate",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "FULL TITLE AGREED TO",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
+      }
+    },
+    {
+      "description": "ORDERED ENROLLED",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:31:20Z"
       }
     }
   ],
@@ -173,6 +289,21 @@
         },
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/Senate/htm/2025-SEBS-0265.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/Senate/pdf/2025-SEBH-0265.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/Senate/htm/2025-SEBH-0265.htm",
           "media_type": "text/html"
         }
       ],
@@ -247,7 +378,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T01:57:07Z",
+    "logs_latest_update": "2026-12-17T12:31:20Z",
     "text_extraction_latest_update": "2026-12-16T02:00:45.385366Z",
     "text_extraction_from_logs_update": "2026-12-16T01:57:07Z"
   }

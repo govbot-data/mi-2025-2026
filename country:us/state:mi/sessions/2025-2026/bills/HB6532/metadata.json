@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6532",
-  "title": "Corrections: prisoners; therapeutic alternative space for prisoners who are a member of a vulnerable population; provide for.  TIE BAR WITH: HB 6533'26",
+  "title": "Corrections: prisoners; therapeutic alternative space for prisoners who are a member of a vulnerable population; provide for. Amends 1953 PA 232 (MCL 791.201 - 791.285) by adding sec. 64e.   TIE BAR WITH: HB 6533'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -111,7 +111,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 791.201",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 791.285",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6532",

@@ -365,34 +365,34 @@
     },
     {
       "description": "APPROVED BY GOVERNOR 12/15/2026 11:10 AM",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-16T01:57:06Z"
+        "log_file_created": "2026-12-17T12:31:23Z"
       }
     },
     {
       "description": "FILED WITH SECRETARY OF STATE 12/15/2026 1:38 PM",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-16T01:57:06Z"
+        "log_file_created": "2026-12-17T12:31:23Z"
       }
     },
     {
       "description": "ASSIGNED PA 0120'26 WITH IMMEDIATE EFFECT",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-16T01:57:06Z"
+        "log_file_created": "2026-12-17T12:31:23Z"
       }
     }
   ],
@@ -616,14 +616,14 @@
       "classification": ""
     },
     {
-      "note": "Senate Enrolled Bill",
+      "note": "Public Act",
       "links": [
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/pdf/2026-SNB-0947.pdf",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/pdf/2026-PA-0120.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/htm/2026-SNB-0947.htm",
+          "url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0120.htm",
           "media_type": "text/html"
         }
       ],
@@ -747,7 +747,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T01:57:06Z",
+    "logs_latest_update": "2026-12-17T12:31:23Z",
     "text_extraction_latest_update": "2026-12-16T02:02:02.678119Z",
     "text_extraction_from_logs_update": "2026-12-16T01:57:06Z"
   }
