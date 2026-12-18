@@ -1,0 +1,10 @@
+Title: HOUSE JOINT RESOLUTION CC
+Official Title: 
+Source: versions - House Introduced Joint Resolution
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE JOINT RESOLUTION CC HOUSE JOINT RESOLUTION CC A joint resolution proposing an amendment to the state constitution of 1963, by adding section 29 to article I, to recognize a right to literacy and provide for funding to ensure that every student in this state can read and write at an appropriate age level. Resolved by the Senate and House of Representatives of the state of Michigan, That the following amendment to the state constitution of 1963, to recognize a right to literacy and provide for funding to ensure that every student in this state can read and write at an appropriate age level, is proposed, agreed to, and submitted to the people of the state: ARTICLE I Sec. 29. (1) All students in this state have the right to an education that ensures that the student attains literacy. (2) The legislature shall appropriate moneys as necessary to ensure that each student in this state is able to read and write at an appropriate age level. Resolved further, That the foregoing amendment shall be submitted to the people of the state at the next general election in the manner provided by law.

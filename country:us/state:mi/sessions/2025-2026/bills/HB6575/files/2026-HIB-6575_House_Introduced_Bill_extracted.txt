@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - House Introduced Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HOUSE BILL NO. 6575 A bill to amend 2020 PA 84, entitled "Michigan reconnect grant act," by amending the title and section 1 (MCL 390.1701), section 1 as amended by 2022 PA 251. the people of the state of michigan enact: TITLE An act to establish certain financial aid programs for certain residents of this state seeking associate certain degrees or industry-recognized certificates or credentials from certain educational and jobs training programs; to provide for the administration of the financial aid programs; and to prescribe certain powers and duties of certain state officers, agencies, and departments. Sec. 1. (1) This act may be cited as the "Michigan reconnect grant act". (2) The reconnect program and reconnect initiative created respectively in this act and the Michigan reconnect grant recipient act, 2020 PA 68, MCL 390.1711 to 390.1723, are intended to provide last-dollar financial assistance to individuals age 25 and older seeking associate degrees, or industry-recognized certificates or credentials, or, subject to section 15d(ii) of the Michigan reconnect grant recipient act, 2020 PA 68, MCL 390.1715, baccalaureate degrees; to provide those individuals with greater access to the education and skills needed to succeed in, and meet the demands of, an evolving economy in which there is continuing demand for a talented local workforce; to drive innovations specific to adult learners in this state's community colleges; to mitigate educational equity gaps in the furtherance of individual prosperity; and to achieve the goal of increasing the number of residents ages 25 to 64 with a college degree or skill certificate or credential to 60% by 2030. Enacting section 1. This amendatory act does not take effect unless Senate Bill No. ____ (request no. S04739'25) or House Bill No. 6574 (request no. H04739'25) of the 103rd Legislature is enacted into law.
