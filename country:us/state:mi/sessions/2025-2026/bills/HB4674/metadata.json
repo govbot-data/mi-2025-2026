@@ -279,6 +279,36 @@
       "_processing": {
         "log_file_created": "2026-12-17T12:31:22Z"
       }
+    },
+    {
+      "description": "returned from Senate without amendment with immediate effect",
+      "date": "2026-12-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:33:26Z"
+      }
+    },
+    {
+      "description": "full title agreed to",
+      "date": "2026-12-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:33:26Z"
+      }
+    },
+    {
+      "description": "bill ordered enrolled 12/18/2026",
+      "date": "2026-12-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:33:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -369,6 +399,36 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Concurred Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billconcurred/House/pdf/2025-HCB-4674.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billconcurred/House/htm/2025-HCB-4674.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Enrolled Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/pdf/2025-HNB-4674.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2025-HNB-4674.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -399,7 +459,7 @@
       "classification": ""
     },
     {
-      "note": "Summary as Reported from Committee (08/13/2025)",
+      "note": "Summary as Reported from Committee/Enrolled Version (08/13/2025)",
       "links": [
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-4674-5DNY0W7V.pdf",
@@ -434,7 +494,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:31:22Z",
+    "logs_latest_update": "2026-12-19T11:33:26Z",
     "text_extraction_latest_update": "2026-12-17T12:39:24.090367Z",
     "text_extraction_from_logs_update": "2026-12-17T12:31:22Z"
   }

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6586",
-  "title": "State management: funds; 3-year pilot program to provide guaranteed monthly payments to certain eligible individuals; create.",
+  "title": "State management: funds; 3-year pilot program to provide guaranteed monthly payments to certain eligible individuals; create. Amends sec. 14g of 1939 PA 280 (MCL 400.14g).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -93,7 +93,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 400.14g",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6586",
