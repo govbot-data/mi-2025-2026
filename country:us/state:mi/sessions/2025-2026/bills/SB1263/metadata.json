@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1263",
-  "title": "Elections: voting equipment; standards for electronic voting systems; modify, and modify maintenance of electronic voting system source codes.",
+  "title": "Elections: voting equipment; standards for electronic voting systems; modify, and modify maintenance of electronic voting system source codes. Amends secs. 795, 795a & 797c of 1954 PA 116 (MCL 168.795 et seq.).",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -75,7 +75,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 168.795",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1263",

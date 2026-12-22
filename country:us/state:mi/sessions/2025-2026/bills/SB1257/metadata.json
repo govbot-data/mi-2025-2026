@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1257",
-  "title": "Corporate income tax: deductions; deduction of capital gains attributable to a qualified sale; provide for.  TIE BAR WITH: SB 1256'26,  SB 1258'26,  SB 1259'26",
+  "title": "Corporate income tax: deductions; deduction of capital gains attributable to a qualified sale; provide for. Amends sec. 623 of 1967 PA 281 (MCL 206.623).   TIE BAR WITH: SB 1256'26,  SB 1258'26,  SB 1259'26",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -79,7 +79,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 206.623",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1257",

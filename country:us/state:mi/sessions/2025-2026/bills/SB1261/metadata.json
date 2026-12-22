@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1261",
-  "title": "Health: immunizations; informed consent regarding certain vaccinations; require.",
+  "title": "Health: immunizations; informed consent regarding certain vaccinations; require. Amends sec. 9203 of 1978 PA 368 (MCL 333.9203) & adds sec. 9223.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -72,7 +72,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 333.9203",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1261",

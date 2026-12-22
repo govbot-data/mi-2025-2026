@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1258",
-  "title": "Individual income tax: credit; credit for the qualified sale, conversion, or expansion of a qualified business; provide for.  TIE BAR WITH: SB 1256'26,  SB 1257'26,  SB 1259'26",
+  "title": "Individual income tax: credit; credit for the qualified sale, conversion, or expansion of a qualified business; provide for. Amends 1967 PA 281 (MCL 206.1 - 206.847) by adding sec. 282.   TIE BAR WITH: SB 1256'26,  SB 1257'26,  SB 1259'26",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -96,7 +96,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 206.1",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 206.847",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1258",

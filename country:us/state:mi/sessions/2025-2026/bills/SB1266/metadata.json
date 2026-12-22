@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1266",
-  "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for crimes related to depriving individuals of certain rights; create.  TIE BAR WITH: SB 1264'26",
+  "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for crimes related to depriving individuals of certain rights; create. Amends sec. 16g, ch. XVII of 1927 PA 175 (MCL 777.16g).   TIE BAR WITH: SB 1264'26",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -74,7 +74,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 777.16g",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1266",

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1260",
-  "title": "Elections: petitions; requirements for canvassing ballot question petitions by the board of state canvassers; modify and clarify.",
+  "title": "Elections: petitions; requirements for canvassing ballot question petitions by the board of state canvassers; modify and clarify. Amends secs. 476 & 477 of 1954 PA 116 (MCL 168.476 & 168.477) & adds sec. 476a.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -90,7 +90,24 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 168.476",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 168.477",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1260",

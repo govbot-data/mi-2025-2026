@@ -56,12 +56,12 @@
     },
     {
       "description": "bill electronically reproduced 12/17/2026",
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-18T12:04:37Z"
+        "log_file_created": "2026-12-22T13:16:12Z"
       }
     }
   ],
@@ -126,7 +126,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T12:04:37Z",
+    "logs_latest_update": "2026-12-22T13:16:12Z",
     "text_extraction_latest_update": "2026-12-18T12:05:40.918443Z",
     "text_extraction_from_logs_update": "2026-12-18T12:04:37Z"
   }

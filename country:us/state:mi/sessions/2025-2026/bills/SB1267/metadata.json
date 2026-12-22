@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "SB 1267",
-  "title": "Education: graduation requirements; graduation requirements; modify.",
+  "title": "Education: graduation requirements; graduation requirements; modify. Amends sec. 1280 of 1976 PA 451 (MCL 380.1280) & adds secs. 1278e, 1279i, 1526c, 1531m & 1531n.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -72,7 +72,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 380.1280",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1267",
