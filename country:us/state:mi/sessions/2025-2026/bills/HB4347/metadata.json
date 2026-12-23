@@ -344,7 +344,7 @@
       }
     },
     {
-      "description": "returned from Senate with substitute (S-1) with full title",
+      "description": "returned from Senate with substitute (S-1) with title amendment",
       "date": "2026-12-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -384,7 +384,7 @@
       }
     },
     {
-      "description": "full title agreed to",
+      "description": "title amendment agreed to",
       "date": "2026-12-17",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -610,7 +610,7 @@
       "note": "Substitute (S-1) - 4",
       "links": [
         {
-          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4347-0T3032.pdf",
+          "url": "https://legislature.mi.gov/Home/GetObject?objectName=2025-HCVBH-4347-0T3132.pdf",
           "media_type": "text/html"
         }
       ],
@@ -812,7 +812,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:16:10Z",
+    "logs_latest_update": "2026-12-23T13:04:22Z",
     "text_extraction_latest_update": "2026-12-22T13:17:50.471786Z",
     "text_extraction_from_logs_update": "2026-12-22T13:16:10Z"
   }

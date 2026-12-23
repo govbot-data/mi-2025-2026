@@ -240,6 +240,38 @@
       "_processing": {
         "log_file_created": "2026-12-17T12:31:23Z"
       }
+    },
+    {
+      "description": "FULL TITLE AGREED TO",
+      "date": "2026-12-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:04:21Z"
+      }
+    },
+    {
+      "description": "ORDERED ENROLLED",
+      "date": "2026-12-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:04:21Z"
+      }
+    },
+    {
+      "description": "PRESENTED TO GOVERNOR 12/22/2026 12:14 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:04:21Z"
+      }
     }
   ],
   "sponsorships": [
@@ -362,6 +394,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Enrolled Bill",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/pdf/2025-SNB-0330.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/htm/2025-SNB-0330.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -446,7 +493,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:31:23Z",
+    "logs_latest_update": "2026-12-23T13:04:21Z",
     "text_extraction_latest_update": "2026-12-17T12:33:58.631828Z",
     "text_extraction_from_logs_update": "2026-12-17T12:31:23Z"
   }

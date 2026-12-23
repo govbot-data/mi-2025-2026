@@ -226,10 +226,12 @@
       }
     },
     {
-      "description": "ROLL CALL: ROLL CALL # 300 YEAS 21 NAYS 13 EXCUSED 4 NOT VOTING 0",
+      "description": "PASSED ROLL CALL # 300 YEAS 21 NAYS 13 EXCUSED 4 NOT VOTING 0",
       "date": "2026-12-16",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "passage"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T12:31:20Z"
@@ -501,7 +503,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:16:12Z",
+    "logs_latest_update": "2026-12-23T13:04:23Z",
     "text_extraction_latest_update": "2026-12-22T13:17:32.893028Z",
     "text_extraction_from_logs_update": "2026-12-22T13:16:12Z"
   }

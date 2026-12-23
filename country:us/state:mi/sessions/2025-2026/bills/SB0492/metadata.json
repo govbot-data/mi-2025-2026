@@ -444,7 +444,7 @@
       "classification": ""
     },
     {
-      "note": "ANALYSIS AS PASSED BY THE SENATE (Date Completed: 3-23-26)",
+      "note": "ANALYSIS AS PASSED BY THE SENATE (enrolled version) (Date Completed: 3-23-26)",
       "links": [
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2025-SFA-0492-U.pdf",
@@ -453,6 +453,17 @@
         {
           "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2025-SFA-0492-U.htm",
           "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Summary as Enrolled (12/22/2026)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/House/pdf/2025-HLA-0492-9R6VSN8K.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
