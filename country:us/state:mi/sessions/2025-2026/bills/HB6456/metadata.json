@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 6456",
-  "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
+  "title": "Individual income tax: other; sunset for first-time home buyer accounts; extend. Amends sec. 5 of 2022 PA 6 (MCL 565.1005).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -647,14 +647,6 @@
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 565.1005",
-      "citation_type": "proposed",
-      "effective": null,
-      "expires": null,
-      "url": null
-    },
-    {
-      "publication": "Michigan Compiled Laws",
-      "citation": "MCL 565.1011",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
