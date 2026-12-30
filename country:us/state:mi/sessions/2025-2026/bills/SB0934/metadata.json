@@ -393,6 +393,38 @@
       "_processing": {
         "log_file_created": "2026-12-17T12:31:20Z"
       }
+    },
+    {
+      "description": "APPROVED BY GOVERNOR 12/29/2026 12:00 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T13:27:18Z"
+      }
+    },
+    {
+      "description": "FILED WITH SECRETARY OF STATE 12/29/2026 3:48 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T13:27:18Z"
+      }
+    },
+    {
+      "description": "ASSIGNED PA 0121'26",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T13:27:18Z"
+      }
     }
   ],
   "sponsorships": [
@@ -797,6 +829,14 @@
   ],
   "citations": [
     {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 121 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 125.2302",
       "citation_type": "proposed",
@@ -819,7 +859,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:31:20Z",
+    "logs_latest_update": "2026-12-30T13:27:18Z",
     "text_extraction_latest_update": "2026-12-17T12:32:30.392732Z",
     "text_extraction_from_logs_update": "2026-12-17T12:31:20Z"
   }
