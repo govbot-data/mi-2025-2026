@@ -365,6 +365,38 @@
       "_processing": {
         "log_file_created": "2026-12-17T12:31:23Z"
       }
+    },
+    {
+      "description": "APPROVED BY GOVERNOR 12/29/2026 1:34 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
+      }
+    },
+    {
+      "description": "FILED WITH SECRETARY OF STATE 12/29/2026 6:18 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
+      }
+    },
+    {
+      "description": "ASSIGNED PA 0168'26",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -624,7 +656,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 168 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0691",
@@ -639,8 +680,9 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:04:22Z",
+    "logs_latest_update": "2026-12-31T13:57:51Z",
     "text_extraction_latest_update": "2026-12-23T13:05:41.142982Z",
-    "text_extraction_from_logs_update": "2026-12-23T13:04:22Z"
+    "text_extraction_from_logs_update": "2026-12-23T13:04:22Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

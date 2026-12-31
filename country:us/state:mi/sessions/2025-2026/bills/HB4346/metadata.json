@@ -406,6 +406,16 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:16:11Z"
       }
+    },
+    {
+      "description": "vetoed by the Governor 12/29/2026",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:50Z"
+      }
     }
   ],
   "sponsorships": [
@@ -796,7 +806,7 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:16:11Z",
+    "logs_latest_update": "2026-12-31T13:57:50Z",
     "text_extraction_latest_update": "2026-12-22T13:18:51.900258Z",
     "text_extraction_from_logs_update": "2026-12-22T13:16:11Z"
   }

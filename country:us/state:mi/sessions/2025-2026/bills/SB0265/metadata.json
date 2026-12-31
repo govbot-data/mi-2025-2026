@@ -263,6 +263,38 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:16:13Z"
       }
+    },
+    {
+      "description": "APPROVED BY GOVERNOR 12/29/2026 1:22 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
+    },
+    {
+      "description": "FILED WITH SECRETARY OF STATE 12/29/2026 6:06 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
+    },
+    {
+      "description": "ASSIGNED PA 0162'26",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -370,6 +402,21 @@
       "classification": ""
     },
     {
+      "note": "SUMMARY AS ENROLLED (Date Completed: 12-30-26)",
+      "links": [
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/pdf/2025-SFA-0265-E.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://legislature.mi.gov/documents/2025-2026/billanalysis/Senate/htm/2025-SFA-0265-E.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Summary as Passed by the Senate/Enrolled Version (12/15/2026)",
       "links": [
         {
@@ -382,6 +429,14 @@
     }
   ],
   "citations": [
+    {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 162 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
     {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 247.660k",
@@ -405,8 +460,9 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:16:13Z",
+    "logs_latest_update": "2026-12-31T13:57:49Z",
     "text_extraction_latest_update": "2026-12-22T13:17:13.813602Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:16:13Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:16:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

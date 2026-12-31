@@ -326,6 +326,38 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:16:13Z"
       }
+    },
+    {
+      "description": "approved by the Governor 12/29/2026 12:26 PM",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:52Z"
+      }
+    },
+    {
+      "description": "filed with Secretary of State 12/29/2026 05:10 PM",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:52Z"
+      }
+    },
+    {
+      "description": "assigned PA 134'26",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -688,6 +720,14 @@
   ],
   "citations": [
     {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 134 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 722.872",
       "citation_type": "proposed",
@@ -710,8 +750,9 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:16:13Z",
+    "logs_latest_update": "2026-12-31T13:57:52Z",
     "text_extraction_latest_update": "2026-12-22T13:17:57.749390Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:16:13Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:16:13Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

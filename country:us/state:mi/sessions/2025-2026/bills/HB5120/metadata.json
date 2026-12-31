@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 5120",
-  "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends sec. 2950 of 1961 PA 236 (MCL 600.2950).   TIE BAR WITH: HB 6033'26,  SB 0611'25,  SB 0612'25,  HB 5121'25",
+  "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends sec. 2950 of 1961 PA 236 (MCL 600.2950).   TIE BAR WITH: SB 0611'25,  SB 0612'25,  HB 5121'25,  HB 6033'26",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -398,6 +398,38 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:16:12Z"
+      }
+    },
+    {
+      "description": "approved by the Governor 12/29/2026 12:44 PM",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
+    },
+    {
+      "description": "filed with Secretary of State 12/29/2026 05:28 PM",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
+    },
+    {
+      "description": "assigned PA 143'26",
+      "date": "2026-12-31",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
       }
     }
   ],
@@ -1016,6 +1048,14 @@
   ],
   "citations": [
     {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 143 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 600.2950",
       "citation_type": "proposed",
@@ -1038,8 +1078,9 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:16:12Z",
+    "logs_latest_update": "2026-12-31T13:57:49Z",
     "text_extraction_latest_update": "2026-12-22T13:18:57.122333Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:16:12Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:16:12Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

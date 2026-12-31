@@ -278,6 +278,38 @@
       "_processing": {
         "log_file_created": "2026-12-23T13:04:22Z"
       }
+    },
+    {
+      "description": "APPROVED BY GOVERNOR 12/29/2026 2:26 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
+    },
+    {
+      "description": "FILED WITH SECRETARY OF STATE 12/29/2026 7:10 PM",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
+    },
+    {
+      "description": "ASSIGNED PA 0194'26",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -456,6 +488,14 @@
   ],
   "citations": [
     {
+      "publication": "Michigan Public Acts",
+      "citation": "Public Act 194 of 2026",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
       "publication": "Michigan Compiled Laws",
       "citation": "MCL 15.232",
       "citation_type": "proposed",
@@ -478,8 +518,9 @@
     "division_id": "ocd-division/country:us/state:mi"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:04:22Z",
+    "logs_latest_update": "2026-12-31T13:57:49Z",
     "text_extraction_latest_update": "2026-12-23T13:05:38.625650Z",
-    "text_extraction_from_logs_update": "2026-12-23T13:04:22Z"
+    "text_extraction_from_logs_update": "2026-12-23T13:04:22Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

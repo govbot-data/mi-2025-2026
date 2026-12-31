@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "HB 4393",
-  "title": "Environmental protection: hazardous waste; environmental protection; landfills; disposal fees; increase, and limit certain disposal wells and TENORM disposal. Amends secs. 11102, 11103, 11104, 11108, 11109, 11110, 11125, 11132, 11514b, 11525a, 62501 & 62509 of 1994 PA 451 (MCL 324.11102 et seq.); adds secs. 11122, 62508b & 62509d & repeals secs. 11111 & 11112 of 1994 PA 451 (MCL 324.11111 & 324.11112).",
+  "title": "Environmental protection: hazardous waste; disposal fees; increase, and limit certain disposal wells and TENORM disposal. Amends secs. 11102, 11103, 11104, 11108, 11109, 11110, 11125, 11132, 11514b, 11525a, 62501 & 62509 of 1994 PA 451 (MCL 324.11102 et seq.); adds secs. 11122, 62508b & 62509d & repeals secs. 11111 & 11112 of 1994 PA 451 (MCL 324.11111 & 324.11112).",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -240,6 +240,14 @@
       "effective": null,
       "expires": null,
       "url": null
+    },
+    {
+      "publication": "Michigan Compiled Laws",
+      "citation": "MCL 324.11112",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": null
     }
   ],
   "sources": [
@@ -258,6 +266,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:55:39Z",
     "text_extraction_latest_update": "2026-12-12T09:37:04.460806Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:55:39Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:55:39Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }
